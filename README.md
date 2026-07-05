@@ -7,6 +7,16 @@ shaft through 1:1 printed involute gears, with an AS5600 absolute encoder
 plus a hall index pulse for zeroing — all inside a sealed, fully
 3D-printable housing.
 
+This repo is the hardware companion to the main
+**[Vanchor autopilot](https://github.com/AlexAsplund/Vanchor)** project —
+the firmware there closes the steering loop on the AS5600/hall feedback
+this servo provides.
+
+| | |
+|:---:|:---:|
+| ![Assembly](ai2/renders/Assembly.png) | ![Quarter cutaway](ai2/renders/Cutaway.png) |
+| ![Seal-stack section](ai2/renders/Section.png) | ![Output hub gear](ai2/renders/HubGear.png) |
+
 ## Layout
 
 | Directory | Generation | Status |
