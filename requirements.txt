@@ -1,0 +1,11 @@
+# CAD kernel (aarch64-compatible; CadQuery is NOT - see AGENTS.md)
+build123d==0.11.0
+bd_warehouse
+
+# verification + headless previews (used by tools/verify.py and the
+# bundled parametric-3d-printing skill)
+trimesh
+numpy
+pyrender
+Pillow
+lxml
